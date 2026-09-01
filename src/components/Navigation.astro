@@ -1,0 +1,5 @@
+---
+const base = import.meta.env.BASE_URL;
+const items = [{ label: 'About Me', href: base }, { label: 'Travel Diary', href: `${base}travel` }, { label: 'Thoughts', href: `${base}thoughts` }, { label: 'Book Reviews', href: `${base}book-reviews` }];
+---
+<nav aria-label="Primary navigation"><ul class="primary-nav">{items.map((item) => <li><a href={item.href}>{item.label}</a></li>)}</ul></nav>

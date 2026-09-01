@@ -1,0 +1,6 @@
+---
+import ArticleLayout from './ArticleLayout.astro';
+interface Props { title: string; description: string; date: Date; category: string; role: string; technologies: string[]; featuredImage: string; }
+const { title, description, date, category, role, technologies, featuredImage } = Astro.props;
+---
+<ArticleLayout title={title} description={description} date={date} meta={[category, role, ...technologies]}><span slot="section">Project</span><img class="project-featured-image" src={featuredImage} alt={title} /><slot /></ArticleLayout>

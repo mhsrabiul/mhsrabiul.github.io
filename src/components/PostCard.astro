@@ -1,0 +1,4 @@
+---
+interface Props { href: string; title: string; description: string; date?: Date; meta?: string[]; image?: string; imageAlt?: string; showReadMore?: boolean; } const { href, title, description, date, meta = [], image, imageAlt = title, showReadMore = true } = Astro.props; const formattedDate = date?.toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric' });
+---
+<article class="post-card">{image && <a class="post-card__image" href={href} aria-label={`Read ${title}`}><img src={image} alt={imageAlt} /></a>}<h2><a href={href}>{title}</a></h2><p>{description}</p>{(formattedDate || meta.length > 0) && <p class="post-meta">{formattedDate && <span>{formattedDate}</span>}{meta.map((item) => <span>{item}</span>)}</p>}{image && showReadMore && <a class="editorial-link post-card__link" href={href}>Read more <span aria-hidden="true">→</span></a>}</article>

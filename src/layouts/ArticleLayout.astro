@@ -1,0 +1,6 @@
+---
+import BaseLayout from './BaseLayout.astro'; import PostMeta from '../components/PostMeta.astro'; import Prose from '../components/Prose.astro';
+interface Props { title: string; description: string; category?: string; date?: Date; updatedDate?: Date; meta?: string[]; photos?: string[]; }
+const { title, description, category, date, updatedDate, meta = [], photos = [] } = Astro.props;
+---
+<BaseLayout title={title} description={description}><article class:list={["article-shell", photos.length > 0 && "travel-article"]}><header class="article-header"><p class="eyebrow"><slot name="section" /></p>{category && <p class="article-category">{category}</p>}<h1>{title}</h1><p class="lede">{description}</p><PostMeta date={date} updatedDate={updatedDate} items={meta} /></header>{photos.length > 0 && <div class="travel-gallery">{photos.map((photo, index) => <figure><img src={photo} alt={`${title}, photograph ${index + 1}`} loading={index > 0 ? 'lazy' : undefined} /></figure>)}</div>}<Prose><slot /></Prose></article></BaseLayout>

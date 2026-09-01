@@ -1,0 +1,13 @@
+<a class="back-to-top" href="#top" aria-label="Return to top" title="Return to top" aria-hidden="true">&uarr;</a>
+
+<script>
+  const backToTop = document.querySelector('.back-to-top');
+
+  const updateVisibility = () => {
+    backToTop?.classList.toggle('is-visible', window.scrollY > 320);
+    backToTop?.setAttribute('aria-hidden', window.scrollY <= 320 ? 'true' : 'false');
+  };
+
+  window.addEventListener('scroll', updateVisibility, { passive: true });
+  updateVisibility();
+</script>

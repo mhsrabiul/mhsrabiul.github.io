@@ -1,0 +1,4 @@
+---
+interface Props { href: string; title: string; description: string; date: Date; size: 'small' | 'medium' | 'large'; } const { href, title, description, date, size, ...attrs } = Astro.props; const formattedDate = date.toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric' });
+---
+<article {...attrs} class:list={['thought-card', `thought-card--${size}`]}><p class="post-meta">{formattedDate}</p><h2><a href={href}>{title}</a></h2><p>{description}</p></article>

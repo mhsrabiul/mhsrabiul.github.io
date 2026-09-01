@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" href="/favicon.ico"><meta name="generator" content="Astro v7.2.4"><meta name="description" content="A spatial econometric analysis of flood prediction and indirect spillover effects between weather stations across Bangladesh."><title>Flood Spillover Prediction Using Spatial Lag Model (SLM) and Spatial Error Model (SEM)</title><link rel="stylesheet" href="/_astro/BaseLayout.CjaskcBl.css"></head><body><header id="top" class="site-header"><div class="site-frame"><a class="site-name" href="/">Md Rabiul Hasan</a><nav aria-label="Primary navigation"><ul class="primary-nav"><li><a href="/">About Me</a></li><li><a href="/travel">Travel Diary</a></li><li><a href="/thoughts">Thoughts</a></li><li><a href="/book-reviews">Book Reviews</a></li></ul></nav></div></header><main><article class="article-shell"><header class="article-header"><p class="eyebrow"><span>Project</span></p><h1>Flood Spillover Prediction Using Spatial Lag Model (SLM) and Spatial Error Model (SEM)</h1><p class="lede">A spatial econometric analysis of flood prediction and indirect spillover effects between weather stations across Bangladesh.</p><p class="post-meta"><span>April 15, 2025</span><span>Spatial Analysis and Data Science</span><span>Researcher</span><span>Spatial Lag Model (SLM)</span><span>Spatial Error Model (SEM)</span><span>Python</span><span>Jupyter Notebook</span><span>Spatial Econometrics</span></p></header><div class="prose"><img class="project-featured-image" src="/images/projects/flood-spillover-prediction/featured.png" alt="Flood Spillover Prediction Using Spatial Lag Model (SLM) and Spatial Error Model (SEM)"><h2 id="overview">Overview</h2>
+<p>This project analyzes flood spillovers in Bangladesh using the <strong>Spatial Lag Model (SLM)</strong> and <strong>Spatial Error Model (SEM)</strong>. The analysis uses meteorological features and weather-station information across different time periods to study both direct flood predictions and indirect spillover effects between neighboring stations.</p>
+<h2 id="dataset">Dataset</h2>
+<p>The dataset includes the following features:</p>
+<ul>
+<li><strong>Station_Names:</strong> Identifier for weather stations</li>
+<li><strong>Year:</strong> Year of the recorded data</li>
+<li><strong>Month:</strong> Month of the recorded data</li>
+<li><strong>Rainfall (mm):</strong> Recorded rainfall amount</li>
+<li><strong>Relative_Humidity (%):</strong> Relative humidity percentage</li>
+<li><strong>Wind_Speed (m/s):</strong> Recorded wind speed</li>
+<li><strong>Cloud_Coverage (okta):</strong> Cloud coverage measured in oktas</li>
+<li><strong>Bright_Sunshine (hours):</strong> Duration of bright sunshine</li>
+<li><strong>Station_Number:</strong> Numeric station identifier</li>
+<li><strong>X_COR and Y_COR:</strong> Coordinates used for spatial analysis</li>
+<li><strong>LATITUDE and LONGITUDE:</strong> Geographic station coordinates</li>
+<li><strong>ALT (m):</strong> Station altitude</li>
+<li><strong>Period:</strong> Data-recording period</li>
+<li><strong>Flood? (binary):</strong> Flood occurrence indicator</li>
+<li><strong>Temp_Range (C):</strong> Recorded temperature range</li>
+</ul>
+<h2 id="data-source">Data Source</h2>
+<p>The dataset was obtained from another GitHub repository. The source dataset should be cited as follows:</p>
+<blockquote>
+<p>Gauhar, N., Das, S., &amp; Moury, K. S. (2021). Prediction of flood in Bangladesh using k-nearest neighbors algorithm. In <em>2021 2nd International Conference on Robotics, Electrical and Signal Processing Techniques (ICREST)</em> (pp. 357-361). IEEE.</p>
+</blockquote>
+<h2 id="project-files">Project Files</h2>
+<ul>
+<li><strong>Flood_spillover.ipynb:</strong> Main Jupyter Notebook for flood prediction and spillover analysis using SLM and SEM. It includes data preprocessing, spatial analysis, and model evaluation.</li>
+<li><strong>Data:</strong> Dataset used for the analysis.</li>
+<li><strong>ShapeFiles:</strong> Shapefiles used for mapping and spatial analysis.</li>
+<li><strong>README.md:</strong> Project documentation.</li>
+</ul>
+<h2 id="methodology">Methodology</h2>
+<p>This project applies spatial econometrics to predict flood occurrences and analyze spillover effects.</p>
+<h3 id="spatial-lag-model-slm">Spatial Lag Model (SLM)</h3>
+<p>The SLM captures spatial dependency in flood occurrences. It models how flood risk at one station can be influenced by conditions at neighboring stations.</p>
+<h3 id="spatial-error-model-sem">Spatial Error Model (SEM)</h3>
+<p>The SEM models spatial dependence in the error terms, helping account for unobserved factors shared across neighboring stations.</p>
+<p>Both models are compared for performance, and stations that are more vulnerable to spillover effects are identified through spatial analysis.</p>
+<h2 id="results">Results</h2>
+<p>The spatial models reveal significant spillover effects, with some stations showing higher indirect flood risks based on the conditions of their neighbors. The temporal component is also examined to understand how flood risks evolve across different regions and time periods.</p>
+<h2 id="key-contributions">Key Contributions</h2>
+<ul>
+<li>Applied spatial econometric models to flood prediction in Bangladesh</li>
+<li>Distinguished direct flood risk from indirect neighboring-station effects</li>
+<li>Compared Spatial Lag Model and Spatial Error Model behavior</li>
+<li>Incorporated meteorological, temporal, and geographic station features</li>
+<li>Identified stations that are more exposed to flood spillover effects</li>
+</ul>
+<h2 id="citation">Citation</h2>
+<p>If you use this project or its dataset in your research, cite the original dataset source:</p>
+<blockquote>
+<p>Gauhar, N., Das, S., &amp; Moury, K. S. (2021). Prediction of flood in Bangladesh using k-nearest neighbors algorithm. In <em>2021 2nd International Conference on Robotics, Electrical and Signal Processing Techniques (ICREST)</em> (pp. 357-361). IEEE.</p>
+</blockquote>
+<h2 id="license">License</h2>
+<p>This project is licensed under the MIT License. See the project repository’s <code>LICENSE</code> file for details.</p>
+</div></article></main><footer class="site-footer"><div class="site-frame"><p>Take ❤️ from MD RABIUL HASAN © 2026</p></div></footer><a class="back-to-top" href="#top" aria-label="Return to top" title="Return to top" aria-hidden="true">&uarr;</a><script type="module">var e=document.querySelector(`.back-to-top`),t=()=>{e?.classList.toggle(`is-visible`,window.scrollY>320),e?.setAttribute(`aria-hidden`,window.scrollY<=320?`true`:`false`)};window.addEventListener(`scroll`,t,{passive:!0}),t();</script></body></html>

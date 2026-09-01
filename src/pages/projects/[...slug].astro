@@ -1,0 +1,4 @@
+---
+import { getCollection, render } from 'astro:content'; import ProjectLayout from '../../layouts/ProjectLayout.astro'; export async function getStaticPaths() { const posts = await getCollection('projects', ({ data }) => !data.draft || !import.meta.env.PROD); return posts.map((post) => ({ params: { slug: post.id }, props: { post } })); } const { post } = Astro.props; const { Content } = await render(post); const base = import.meta.env.BASE_URL;
+---
+<ProjectLayout title={post.data.title} description={post.data.description} date={post.data.date} category={post.data.category} role={post.data.role} technologies={post.data.technologies} featuredImage={`${base}${post.data.featuredImage}`}><Content /></ProjectLayout>

@@ -1,0 +1,76 @@
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Generated 1ms","label":"types","level":"info"}
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Syncing content","label":"content","level":"info"}
+{"message":"Astro config changed","label":"content","level":"info"}
+{"message":"Clearing content store","label":"content","level":"info"}
+{"message":"Synced content","label":"content","level":"info"}
+{"message":"Re-optimizing dependencies because vite config has changed","label":"vite","level":"info"}
+{"message":" astro  v7.2.4 ready in 2818 ms\n┃ Local    http://localhost:4321/\n┃ Network  http://192.168.0.104:4321/","label":"SKIP_FORMAT","level":"info"}
+{"message":"watching for file changes...","label":null,"level":"info"}
+{"message":"[200] /thoughts 83ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 4ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 7ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 19ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 4ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 4ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 5ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 5ms","label":null,"level":"info"}
+{"message":"[200] /travel 21ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 4ms","label":null,"level":"info"}
+{"message":"src/pages/book-reviews/index.astro","label":"watch","level":"info"}
+{"message":"Failed to update routes via HMR:\n TypeError: undefined is not a function","label":"router","level":"error"}
+{"message":"Failed to update routes via HMR:\n TypeError: undefined is not a function","label":"router","level":"error"}
+{"message":"[200] /book-reviews 33ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 5ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 6ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 43ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 3ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 7ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 5ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 2ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 2ms","label":null,"level":"info"}
+{"message":"src/pages/book-reviews/index.astro","label":"watch","level":"info"}
+{"message":"Failed to update routes via HMR:\n TypeError: undefined is not a function","label":"router","level":"error"}
+{"message":"Failed to update routes via HMR:\n TypeError: undefined is not a function","label":"router","level":"error"}
+{"message":"[200] /book-reviews 12ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 5ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 2ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 2ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 5ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 7ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 8ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 2ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 2ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 30ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 26ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 64ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 30ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 11ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 9ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 6ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 6ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 209ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 4ms","label":null,"level":"info"}
+{"message":"[200] /travel 11ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 2ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 2ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 1ms","label":null,"level":"info"}
+{"message":"[200] /travel 6ms","label":null,"level":"info"}
+{"message":"[200] /thoughts 4ms","label":null,"level":"info"}
+{"message":"[200] /book-reviews 4ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 2ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 3ms","label":null,"level":"info"}
+{"message":"[404] /images/books/left-hand-of-darkness.jpg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/books/piranesi.jpg 2ms","label":null,"level":"info"}
+{"message":"[200] / 16ms","label":null,"level":"info"}

@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content'; import BaseLayout from '../../layouts/BaseLayout.astro';
+const posts = (await getCollection('bookReviews', ({ data }) => !data.draft)).sort((a, b) => b.data.reviewDate.valueOf() - a.data.reviewDate.valueOf()); const categories = [...new Set(posts.flatMap((post) => post.data.genre))].sort(); const base = import.meta.env.BASE_URL;
+---
+<BaseLayout title="Book Reviews" description="Reviews and notes about books I read."><main class="travel-page page-shell"><header class="travel-intro"><div><p class="travel-kicker">Shelf / 01</p><h1>Book Reviews</h1></div><p class="travel-intro__copy">Reading notes, observations, and the books that stayed with me.</p></header>{posts.length > 0 ? <><div class="travel-controls" data-book-controls><p class="travel-count"><span>{posts.length.toString().padStart(2, '0')}</span> reviews</p><label>Category <select data-category-filter><option value="">All categories</option>{categories.map((category) => <option value={category}>{category}</option>)}</select></label><label>Time <select data-date-sort><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div><div class="travel-list">{posts.map((post, index) => <article class:list={['travel-entry', index % 2 === 1 && 'travel-entry--reverse']} data-book-post data-category={post.data.genre.join('|')} data-date={post.data.reviewDate.toISOString()}><a class="travel-entry__image" href={`${base}book-reviews/${post.id}`} aria-label={`Read ${post.data.title}`}><img src={post.data.coverImage ?? '/images/default-book-cover.jpg'} alt={post.data.title} /></a><div class="travel-entry__body"><p class="travel-entry__number">{String(index + 1).padStart(2, '0')}</p><h2><a href={`${base}book-reviews/${post.id}`}>{post.data.title}</a></h2><p class="travel-entry__description">{post.data.description}</p><p class="post-meta"><span>{post.data.reviewDate.toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric' })}</span><span>{post.data.bookAuthor}</span>{post.data.genre.length > 0 && <span>{post.data.genre.join(', ')}</span>}</p>{post.data.genre.length > 0 && <ul class="travel-tags" aria-label="Genres">{post.data.genre.map((genre) => <li>{genre}</li>)}</ul>}<a class="editorial-link" href={`${base}book-reviews/${post.id}`}>Open review <span aria-hidden="true">→</span></a></div></article>)}</div></> : <p>No book reviews have been published yet.</p>}</main></BaseLayout>
+<script>
+	const controls = document.querySelector('[data-book-controls]');
+	if (controls) {
+		const category = controls.querySelector('[data-category-filter]') as HTMLSelectElement;
+		const sort = controls.querySelector('[data-date-sort]') as HTMLSelectElement;
+		const list = document.querySelector('.travel-list');
+		const update = () => {
+			const posts = [...document.querySelectorAll<HTMLElement>('[data-book-post]')];
+			posts.sort((a, b) => (sort.value === 'newest' ? -1 : 1) * (new Date(a.dataset.date!).valueOf() - new Date(b.dataset.date!).valueOf()));
+			posts.forEach((post) => {
+				const matches = !category.value || post.dataset.category?.split('|').includes(category.value);
+				post.hidden = !matches;
+				list?.append(post);
+			});
+		};
+		category.addEventListener('change', update);
+		sort.addEventListener('change', update);
+	}
+</script>

@@ -1,0 +1,4 @@
+---
+interface Props { href: string; title: string; description: string; } const { href, title, description } = Astro.props;
+---
+<a class="professional-link-card" href={href}><h2>{title}</h2><p>{description}</p></a>

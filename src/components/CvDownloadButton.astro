@@ -1,0 +1,4 @@
+---
+interface Props { href?: string; } const { href } = Astro.props;
+---
+{href ? <a class="cv-download" href={href} download>Download CV (PDF)</a> : <button class="cv-download" type="button" disabled>Download CV (PDF)</button>}

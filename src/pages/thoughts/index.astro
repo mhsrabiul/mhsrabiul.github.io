@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content'; import BaseLayout from '../../layouts/BaseLayout.astro'; import ThoughtCard from '../../components/ThoughtCard.astro';
+const posts = (await getCollection('thoughts', ({ data }) => !data.draft)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()); const categories = [...new Set(posts.map((post) => post.data.category))].sort(); const base = import.meta.env.BASE_URL;
+---
+<BaseLayout title="Thoughts" description="Fragments, questions, observations, and ideas."><main class="travel-page page-shell"><header class="travel-intro"><div><p class="travel-kicker">Notes / 01</p><h1>Thoughts</h1></div><p class="travel-intro__copy">Fragments, questions, observations, and ideas worth keeping in view.</p></header>{posts.length > 0 ? <><div class="travel-controls" data-thought-controls><p class="travel-count"><span>{posts.length.toString().padStart(2, '0')}</span> notes</p><label>Category <select data-category-filter><option value="">All categories</option>{categories.map((category) => <option value={category}>{category}</option>)}</select></label><label>Time <select data-date-sort><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div><div class="thought-grid">{posts.map((post) => <ThoughtCard data-thought-post data-category={post.data.category} data-date={post.data.pubDate.toISOString()} href={`${base}thoughts/${post.id}`} title={post.data.title} description={post.data.description} date={post.data.pubDate} size={post.data.size} />)}</div></> : <p>No thoughts have been published yet.</p>}</main></BaseLayout>
+<script>
+	const controls = document.querySelector('[data-thought-controls]');
+	if (controls) {
+		const category = controls.querySelector('[data-category-filter]') as HTMLSelectElement;
+		const sort = controls.querySelector('[data-date-sort]') as HTMLSelectElement;
+		const list = document.querySelector('.thought-grid');
+		const update = () => {
+			const posts = [...document.querySelectorAll<HTMLElement>('[data-thought-post]')];
+			posts.sort((a, b) => (sort.value === 'newest' ? -1 : 1) * (new Date(a.dataset.date!).valueOf() - new Date(b.dataset.date!).valueOf()));
+			posts.forEach((post) => {
+				const matches = !category.value || post.dataset.category === category.value;
+				post.hidden = !matches;
+				list?.append(post);
+			});
+		};
+		category.addEventListener('change', update);
+		sort.addEventListener('change', update);
+	}
+</script>
